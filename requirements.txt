@@ -1,0 +1,18 @@
+# Core
+pandas>=2.0
+tqdm>=4.66          # optional — bot runs without it
+
+# Market data (free, no API key)
+yfinance>=0.2.38
+
+# News RSS
+feedparser>=6.0
+
+# HTML parsing (speeds up Wikipedia universe scrape)
+requests>=2.31
+lxml>=4.9
+
+# Future ML extension (uncomment when ready)
+# scikit-learn>=1.4
+# xgboost>=2.0
+# lightgbm>=4.3
